@@ -1,0 +1,45 @@
+Results for output field Class
+	Comparing $C-Class with Class
+		'Partition'            Testing            Training         
+		Correct                  2,501   91.81%     10,759   98.82%
+		Wrong                      223    8.19%        128    1.18%
+		Total                    2,724              10,887         
+
+		Coincidence Matrix for $C-Class (rows show actuals)
+			'Partition' = Testing            BARBUNYA   BOMBAY   CALI   DERMASON   HOROZ   SEKER   SIRA
+			BARBUNYA                              268        1     16          0       0       2      3
+			BOMBAY                                  0       95      0          0       0       0      0
+			CALI                                   12        0    272          0       7       2      3
+			DERMASON                                0        0      0        648       5      14     49
+			HOROZ                                   1        0      4          5     367       0      9
+			SEKER                                   2        0      0         10       0     395      7
+			SIRA                                    4        0      0         47       9      11    456
+
+			'Partition' = Training            BARBUNYA   BOMBAY    CALI   DERMASON   HOROZ   SEKER    SIRA
+			BARBUNYA                             1,007        0      13          0       5       1       6
+			BOMBAY                                   0      427       0          0       0       0       0
+			CALI                                     4        0   1,323          0       2       2       3
+			DERMASON                                 0        0       0      2,818       2       5       5
+			HOROZ                                    0        0       5          8   1,518       0      11
+			SEKER                                    2        0       0          5       0   1,594      12
+			SIRA                                     3        0       0         17       8       9   2,072
+
+		Performance Evaluation
+			'Partition' = Testing                 
+			BARBUNYA                         2.171
+			BOMBAY                           3.346
+			CALI                             2.149
+			DERMASON                         1.245
+			HOROZ                            1.898
+			SEKER                            1.813
+			SIRA                             1.498
+
+			'Partition' = Training                 
+			BARBUNYA                          2.347
+			BOMBAY                            3.239
+			CALI                              2.086
+			DERMASON                          1.337
+			HOROZ                             1.943
+			SEKER                             1.899
+			SIRA                              1.624
+

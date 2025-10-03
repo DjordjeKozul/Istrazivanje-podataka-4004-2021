@@ -1,0 +1,46 @@
+Analysis
+	Number of Rules: 138
+	Number of Valid Transactions: 13,611
+	Minimum Support: 3.049%
+	Maximum Support: 15.135%
+	Minimum Confidence: 70.305%
+	Maximum Confidence: 100.0%
+	Minimum Lift: 2.812%
+	Maximum Lift: 26.075%
+	Minimum Deployability: 0.0%
+	Maximum Deployability 3.651%
+	Minimum Rule Support: 2.233%
+	Maximum Rule Support: 12.931%
+Fields
+	Consequents
+		Class
+		Area_SDBIN
+		AspectRation_SDBIN
+		Extent_SDBIN
+		Solidity_SDBIN
+		roundness_SDBIN
+		ShapeFactor4_SDBIN
+	Antecedents
+		Class
+		Area_SDBIN
+		AspectRation_SDBIN
+		Extent_SDBIN
+		Solidity_SDBIN
+		roundness_SDBIN
+		ShapeFactor4_SDBIN
+Build Settings
+	Use partitioned data: false
+	Maximum number of antecedents: 5
+	Minimum antecedent support (%): 3.0
+	Minimum rule confidence (%): 70.0
+	Optimize: Speed
+	Only true values for flags: true
+	Transactional data: false
+Training Summary
+	Algorithm: Apriori
+	Model type: Association
+	Stream: Stream1
+	User: student
+	Date built: 10/3/25 6:42 PM
+	Application: IBM® SPSS® Modeler 18.3
+	Elapsed time for model build: 0 hours, 0 mins, 3 secs
